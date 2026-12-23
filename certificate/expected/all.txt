@@ -1,0 +1,1544 @@
+TILE a=[0.9495,0.9496] c=[1.99,1.991] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.92167033  kappa_-/kappa_+ >= 1.15208791
+C5 boxes=2426 margin>=4.4876e-05 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[1.991,1.992] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921628183  kappa_-/kappa_+ >= 1.15203522
+C5 boxes=2421 margin>=8.9897e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[1.992,1.993] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921586124  kappa_-/kappa_+ >= 1.15198265
+C5 boxes=2409 margin>=1.3566e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[1.993,1.994] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921544152  kappa_-/kappa_+ >= 1.15193019
+C5 boxes=2399 margin>=2.4152e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[1.994,1.995] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921502268  kappa_-/kappa_+ >= 1.15187783
+C5 boxes=2390 margin>=2.7509e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[1.995,1.996] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921460471  kappa_-/kappa_+ >= 1.15182558
+C5 boxes=2378 margin>=4.6585e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[1.996,1.997] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921418761  kappa_-/kappa_+ >= 1.15177345
+C5 boxes=2368 margin>=2.4449e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[1.997,1.998] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921377137  kappa_-/kappa_+ >= 1.15172142
+C5 boxes=2360 margin>=5.5046e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[1.998,1.999] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921335599  kappa_-/kappa_+ >= 1.15166949
+C5 boxes=2357 margin>=8.7345e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[1.999,2] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921294148  kappa_-/kappa_+ >= 1.15161768
+C5 boxes=2348 margin>=2.2586e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[2,2.001] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921252782  kappa_-/kappa_+ >= 1.15156597
+C5 boxes=2336 margin>=4.2073e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[2.001,2.002] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921211502  kappa_-/kappa_+ >= 1.15151437
+C5 boxes=2330 margin>=1.3792e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[2.002,2.003] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921170307  kappa_-/kappa_+ >= 1.15146288
+C5 boxes=2320 margin>=2.9901e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[2.003,2.004] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921129197  kappa_-/kappa_+ >= 1.15141149
+C5 boxes=2311 margin>=1.1116e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[2.004,2.005] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921088172  kappa_-/kappa_+ >= 1.15136021
+C5 boxes=2306 margin>=1.2299e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[2.005,2.006] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921047231  kappa_-/kappa_+ >= 1.15130903
+C5 boxes=2294 margin>=1.1657e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[2.006,2.007] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921006374  kappa_-/kappa_+ >= 1.15125796
+C5 boxes=2287 margin>=2.9860e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[2.007,2.008] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920965602  kappa_-/kappa_+ >= 1.151207
+C5 boxes=2282 margin>=1.0969e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[2.008,2.009] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920924913  kappa_-/kappa_+ >= 1.15115614
+C5 boxes=2275 margin>=1.3415e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9496] c=[2.009,2.01] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920884308  kappa_-/kappa_+ >= 1.15110538
+C5 boxes=2272 margin>=8.5101e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[1.99,1.991] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921406716  kappa_-/kappa_+ >= 1.15175839
+C5 boxes=2409 margin>=4.4706e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[1.991,1.992] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921364662  kappa_-/kappa_+ >= 1.15170582
+C5 boxes=2398 margin>=4.3374e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[1.992,1.993] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921322696  kappa_-/kappa_+ >= 1.15165337
+C5 boxes=2387 margin>=3.7844e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[1.993,1.994] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921280817  kappa_-/kappa_+ >= 1.15160102
+C5 boxes=2374 margin>=4.2213e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[1.994,1.995] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921239026  kappa_-/kappa_+ >= 1.15154878
+C5 boxes=2365 margin>=9.7114e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[1.995,1.996] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921197321  kappa_-/kappa_+ >= 1.15149665
+C5 boxes=2358 margin>=1.9693e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[1.996,1.997] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921155703  kappa_-/kappa_+ >= 1.15144462
+C5 boxes=2350 margin>=1.0820e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[1.997,1.998] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921114171  kappa_-/kappa_+ >= 1.15139271
+C5 boxes=2340 margin>=5.8706e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[1.998,1.999] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921072726  kappa_-/kappa_+ >= 1.1513409
+C5 boxes=2336 margin>=2.9436e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[1.999,2] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921031366  kappa_-/kappa_+ >= 1.1512892
+C5 boxes=2327 margin>=1.5344e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[2,2.001] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920990091  kappa_-/kappa_+ >= 1.15123761
+C5 boxes=2319 margin>=5.4602e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[2.001,2.002] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920948902  kappa_-/kappa_+ >= 1.15118612
+C5 boxes=2312 margin>=3.7229e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[2.002,2.003] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920907799  kappa_-/kappa_+ >= 1.15113474
+C5 boxes=2302 margin>=4.8791e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[2.003,2.004] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920866779  kappa_-/kappa_+ >= 1.15108347
+C5 boxes=2292 margin>=4.4415e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[2.004,2.005] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920825845  kappa_-/kappa_+ >= 1.1510323
+C5 boxes=2286 margin>=1.7188e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[2.005,2.006] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920784995  kappa_-/kappa_+ >= 1.15098124
+C5 boxes=2281 margin>=8.4128e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[2.006,2.007] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920744228  kappa_-/kappa_+ >= 1.15093028
+C5 boxes=2277 margin>=3.8095e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[2.007,2.008] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920703546  kappa_-/kappa_+ >= 1.15087943
+C5 boxes=2270 margin>=4.4340e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[2.008,2.009] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920662947  kappa_-/kappa_+ >= 1.15082868
+C5 boxes=2266 margin>=1.6262e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9496,0.9497] c=[2.009,2.01] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920622431  kappa_-/kappa_+ >= 1.15077803
+C5 boxes=2260 margin>=9.6884e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[1.99,1.991] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921143189  kappa_-/kappa_+ >= 1.15142898
+C5 boxes=2382 margin>=1.5240e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[1.991,1.992] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921101228  kappa_-/kappa_+ >= 1.15137653
+C5 boxes=2370 margin>=8.3298e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[1.992,1.993] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921059355  kappa_-/kappa_+ >= 1.15132419
+C5 boxes=2365 margin>=4.1019e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[1.993,1.994] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.921017569  kappa_-/kappa_+ >= 1.15127196
+C5 boxes=2355 margin>=5.9604e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[1.994,1.995] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.92097587  kappa_-/kappa_+ >= 1.15121983
+C5 boxes=2350 margin>=7.3853e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[1.995,1.996] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920934257  kappa_-/kappa_+ >= 1.15116782
+C5 boxes=2342 margin>=6.8786e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[1.996,1.997] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920892731  kappa_-/kappa_+ >= 1.15111591
+C5 boxes=2330 margin>=2.0879e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[1.997,1.998] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920851291  kappa_-/kappa_+ >= 1.15106411
+C5 boxes=2324 margin>=6.0972e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[1.998,1.999] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920809938  kappa_-/kappa_+ >= 1.15101242
+C5 boxes=2316 margin>=1.0294e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[1.999,2] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920768669  kappa_-/kappa_+ >= 1.15096083
+C5 boxes=2308 margin>=4.5467e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[2,2.001] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920727486  kappa_-/kappa_+ >= 1.15090935
+C5 boxes=2301 margin>=1.2103e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[2.001,2.002] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920686389  kappa_-/kappa_+ >= 1.15085798
+C5 boxes=2294 margin>=2.6267e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[2.002,2.003] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920645376  kappa_-/kappa_+ >= 1.15080672
+C5 boxes=2285 margin>=1.1099e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[2.003,2.004] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920604448  kappa_-/kappa_+ >= 1.15075556
+C5 boxes=2278 margin>=3.0733e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[2.004,2.005] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920563604  kappa_-/kappa_+ >= 1.1507045
+C5 boxes=2276 margin>=1.5603e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[2.005,2.006] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920522844  kappa_-/kappa_+ >= 1.15065355
+C5 boxes=2270 margin>=2.5683e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[2.006,2.007] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920482168  kappa_-/kappa_+ >= 1.15060271
+C5 boxes=2268 margin>=1.8168e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[2.007,2.008] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920441576  kappa_-/kappa_+ >= 1.15055197
+C5 boxes=2257 margin>=5.0255e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[2.008,2.009] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920401067  kappa_-/kappa_+ >= 1.15050133
+C5 boxes=2255 margin>=3.4183e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9497,0.9498] c=[2.009,2.01] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920360641  kappa_-/kappa_+ >= 1.1504508
+C5 boxes=2251 margin>=4.8758e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[1.99,1.991] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920879747  kappa_-/kappa_+ >= 1.15109968
+C5 boxes=2361 margin>=1.2566e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[1.991,1.992] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.92083788  kappa_-/kappa_+ >= 1.15104735
+C5 boxes=2353 margin>=8.8976e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[1.992,1.993] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920796099  kappa_-/kappa_+ >= 1.15099512
+C5 boxes=2348 margin>=1.0904e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[1.993,1.994] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920754406  kappa_-/kappa_+ >= 1.150943
+C5 boxes=2338 margin>=1.9624e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[1.994,1.995] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920712799  kappa_-/kappa_+ >= 1.15089099
+C5 boxes=2330 margin>=1.2089e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[1.995,1.996] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920671279  kappa_-/kappa_+ >= 1.15083909
+C5 boxes=2326 margin>=6.2058e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[1.996,1.997] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920629845  kappa_-/kappa_+ >= 1.1507873
+C5 boxes=2317 margin>=2.1669e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[1.997,1.998] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920588498  kappa_-/kappa_+ >= 1.15073562
+C5 boxes=2311 margin>=9.7668e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[1.998,1.999] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920547235  kappa_-/kappa_+ >= 1.15068404
+C5 boxes=2303 margin>=7.6739e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[1.999,2] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920506059  kappa_-/kappa_+ >= 1.15063257
+C5 boxes=2296 margin>=4.4458e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[2,2.001] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920464967  kappa_-/kappa_+ >= 1.1505812
+C5 boxes=2285 margin>=2.5134e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[2.001,2.002] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920423961  kappa_-/kappa_+ >= 1.15052995
+C5 boxes=2277 margin>=4.5820e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[2.002,2.003] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920383039  kappa_-/kappa_+ >= 1.15047879
+C5 boxes=2274 margin>=6.0120e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[2.003,2.004] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920342201  kappa_-/kappa_+ >= 1.15042775
+C5 boxes=2268 margin>=4.7108e-05 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[2.004,2.005] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920301448  kappa_-/kappa_+ >= 1.15037681
+C5 boxes=2262 margin>=1.1365e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[2.005,2.006] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920260779  kappa_-/kappa_+ >= 1.15032597
+C5 boxes=2259 margin>=1.7028e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[2.006,2.007] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920220193  kappa_-/kappa_+ >= 1.15027524
+C5 boxes=2254 margin>=1.0576e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[2.007,2.008] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920179691  kappa_-/kappa_+ >= 1.15022461
+C5 boxes=2248 margin>=7.4551e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[2.008,2.009] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920139272  kappa_-/kappa_+ >= 1.15017409
+C5 boxes=2251 margin>=1.4407e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9498,0.9499] c=[2.009,2.01] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920098935  kappa_-/kappa_+ >= 1.15012366
+C5 boxes=2216 margin>=8.5032e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[1.99,1.991] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920616392  kappa_-/kappa_+ >= 1.15077049
+C5 boxes=2345 margin>=1.7983e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[1.991,1.992] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920574617  kappa_-/kappa_+ >= 1.15071827
+C5 boxes=2338 margin>=1.3174e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[1.992,1.993] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.92053293  kappa_-/kappa_+ >= 1.15066616
+C5 boxes=2333 margin>=1.2615e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[1.993,1.994] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920491329  kappa_-/kappa_+ >= 1.15061416
+C5 boxes=2325 margin>=1.2617e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[1.994,1.995] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920449815  kappa_-/kappa_+ >= 1.15056226
+C5 boxes=2314 margin>=5.3236e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[1.995,1.996] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920408387  kappa_-/kappa_+ >= 1.15051048
+C5 boxes=2310 margin>=1.0786e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[1.996,1.997] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920367046  kappa_-/kappa_+ >= 1.1504588
+C5 boxes=2303 margin>=1.4116e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[1.997,1.998] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.92032579  kappa_-/kappa_+ >= 1.15040723
+C5 boxes=2298 margin>=2.9238e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[1.998,1.999] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920284619  kappa_-/kappa_+ >= 1.15035577
+C5 boxes=2287 margin>=4.5001e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[1.999,2] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920243534  kappa_-/kappa_+ >= 1.15030441
+C5 boxes=2280 margin>=9.2105e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[2,2.001] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920202534  kappa_-/kappa_+ >= 1.15025316
+C5 boxes=2279 margin>=4.8386e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[2.001,2.002] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920161618  kappa_-/kappa_+ >= 1.15020202
+C5 boxes=2273 margin>=6.7595e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[2.002,2.003] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920120788  kappa_-/kappa_+ >= 1.15015098
+C5 boxes=2268 margin>=8.6896e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[2.003,2.004] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920080041  kappa_-/kappa_+ >= 1.15010005
+C5 boxes=2263 margin>=1.2259e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[2.004,2.005] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920039378  kappa_-/kappa_+ >= 1.15004922
+C5 boxes=2261 margin>=6.1397e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[2.005,2.006] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919998799  kappa_-/kappa_+ >= 1.14999849
+C5 boxes=2262 margin>=6.7240e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[2.006,2.007] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919958304  kappa_-/kappa_+ >= 1.14994788
+C5 boxes=2211 margin>=9.3066e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[2.007,2.008] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919917892  kappa_-/kappa_+ >= 1.14989736
+C5 boxes=2190 margin>=1.0546e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[2.008,2.009] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919877562  kappa_-/kappa_+ >= 1.14984695
+C5 boxes=2172 margin>=6.0950e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9499,0.95] c=[2.009,2.01] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919837316  kappa_-/kappa_+ >= 1.14979664
+C5 boxes=2168 margin>=1.5063e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[1.99,1.991] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920353122  kappa_-/kappa_+ >= 1.1504414
+C5 boxes=2331 margin>=1.7481e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[1.991,1.992] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920311441  kappa_-/kappa_+ >= 1.1503893
+C5 boxes=2323 margin>=2.4220e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[1.992,1.993] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920269846  kappa_-/kappa_+ >= 1.1503373
+C5 boxes=2322 margin>=4.8531e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[1.993,1.994] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920228338  kappa_-/kappa_+ >= 1.15028542
+C5 boxes=2317 margin>=1.8604e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[1.994,1.995] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920186917  kappa_-/kappa_+ >= 1.15023364
+C5 boxes=2312 margin>=1.0780e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[1.995,1.996] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920145581  kappa_-/kappa_+ >= 1.15018197
+C5 boxes=2300 margin>=2.3377e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[1.996,1.997] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920104331  kappa_-/kappa_+ >= 1.15013041
+C5 boxes=2296 margin>=3.9495e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[1.997,1.998] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920063167  kappa_-/kappa_+ >= 1.15007895
+C5 boxes=2287 margin>=6.7967e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[1.998,1.999] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920022089  kappa_-/kappa_+ >= 1.15002761
+C5 boxes=2280 margin>=1.8107e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[1.999,2] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919981095  kappa_-/kappa_+ >= 1.14997636
+C5 boxes=2274 margin>=8.9919e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[2,2.001] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919940186  kappa_-/kappa_+ >= 1.14992523
+C5 boxes=2268 margin>=7.4787e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[2.001,2.002] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919899362  kappa_-/kappa_+ >= 1.1498742
+C5 boxes=2260 margin>=7.2145e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[2.002,2.003] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919858622  kappa_-/kappa_+ >= 1.14982327
+C5 boxes=2253 margin>=8.0456e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[2.003,2.004] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919817966  kappa_-/kappa_+ >= 1.14977245
+C5 boxes=2237 margin>=1.2742e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[2.004,2.005] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919777394  kappa_-/kappa_+ >= 1.14972174
+C5 boxes=2199 margin>=3.0944e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[2.005,2.006] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919736905  kappa_-/kappa_+ >= 1.14967113
+C5 boxes=2210 margin>=1.2145e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[2.006,2.007] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.9196965  kappa_-/kappa_+ >= 1.14962062
+C5 boxes=2171 margin>=4.2585e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[2.007,2.008] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919656178  kappa_-/kappa_+ >= 1.14957022
+C5 boxes=2189 margin>=2.0058e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[2.008,2.009] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919615938  kappa_-/kappa_+ >= 1.14951992
+C5 boxes=2145 margin>=1.5009e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.95,0.9501] c=[2.009,2.01] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919575781  kappa_-/kappa_+ >= 1.14946972
+C5 boxes=2132 margin>=1.0177e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[1.99,1.991] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920089939  kappa_-/kappa_+ >= 1.15011242
+C5 boxes=2323 margin>=1.6292e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[1.991,1.992] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.92004835  kappa_-/kappa_+ >= 1.15006043
+C5 boxes=2316 margin>=4.5179e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[1.992,1.993] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.920006849  kappa_-/kappa_+ >= 1.15000856
+C5 boxes=2309 margin>=2.1313e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[1.993,1.994] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919965433  kappa_-/kappa_+ >= 1.14995679
+C5 boxes=2301 margin>=2.4861e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[1.994,1.995] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919924104  kappa_-/kappa_+ >= 1.14990513
+C5 boxes=2294 margin>=1.1265e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[1.995,1.996] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919882861  kappa_-/kappa_+ >= 1.14985357
+C5 boxes=2286 margin>=2.7140e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[1.996,1.997] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919841703  kappa_-/kappa_+ >= 1.14980212
+C5 boxes=2274 margin>=4.4732e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[1.997,1.998] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919800631  kappa_-/kappa_+ >= 1.14975078
+C5 boxes=2278 margin>=2.8822e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[1.998,1.999] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919759644  kappa_-/kappa_+ >= 1.14969955
+C5 boxes=2274 margin>=2.8348e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[1.999,2] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919718742  kappa_-/kappa_+ >= 1.14964842
+C5 boxes=2205 margin>=6.9015e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[2,2.001] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919677924  kappa_-/kappa_+ >= 1.1495974
+C5 boxes=2215 margin>=1.1941e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[2.001,2.002] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919637191  kappa_-/kappa_+ >= 1.14954648
+C5 boxes=2198 margin>=1.4905e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[2.002,2.003] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919596542  kappa_-/kappa_+ >= 1.14949567
+C5 boxes=2181 margin>=1.8358e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[2.003,2.004] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919555977  kappa_-/kappa_+ >= 1.14944497
+C5 boxes=2201 margin>=7.4848e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[2.004,2.005] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919515495  kappa_-/kappa_+ >= 1.14939436
+C5 boxes=2190 margin>=2.2505e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[2.005,2.006] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919475097  kappa_-/kappa_+ >= 1.14934387
+C5 boxes=2144 margin>=5.8691e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[2.006,2.007] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919434782  kappa_-/kappa_+ >= 1.14929347
+C5 boxes=2166 margin>=7.2713e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[2.007,2.008] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919394549  kappa_-/kappa_+ >= 1.14924318
+C5 boxes=2121 margin>=4.3733e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[2.008,2.009] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.9193544  kappa_-/kappa_+ >= 1.149193
+C5 boxes=2134 margin>=5.0996e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9501,0.9502] c=[2.009,2.01] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919314332  kappa_-/kappa_+ >= 1.14914291
+C5 boxes=2125 margin>=4.9493e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[1.99,1.991] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919826841  kappa_-/kappa_+ >= 1.14978355
+C5 boxes=2303 margin>=4.0824e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[1.991,1.992] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919785346  kappa_-/kappa_+ >= 1.14973168
+C5 boxes=2308 margin>=1.1942e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[1.992,1.993] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919743937  kappa_-/kappa_+ >= 1.14967992
+C5 boxes=2302 margin>=2.6845e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[1.993,1.994] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919702614  kappa_-/kappa_+ >= 1.14962826
+C5 boxes=2297 margin>=1.3483e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[1.994,1.995] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919661377  kappa_-/kappa_+ >= 1.14957672
+C5 boxes=2289 margin>=3.5403e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[1.995,1.996] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919620226  kappa_-/kappa_+ >= 1.14952528
+C5 boxes=2264 margin>=2.1550e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[1.996,1.997] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919579161  kappa_-/kappa_+ >= 1.14947395
+C5 boxes=2250 margin>=9.4573e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[1.997,1.998] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.91953818  kappa_-/kappa_+ >= 1.14942272
+C5 boxes=2213 margin>=5.0301e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[1.998,1.999] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919497285  kappa_-/kappa_+ >= 1.1493716
+C5 boxes=2218 margin>=1.2458e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[1.999,2] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919456474  kappa_-/kappa_+ >= 1.14932059
+C5 boxes=2168 margin>=4.7765e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[2,2.001] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919415748  kappa_-/kappa_+ >= 1.14926968
+C5 boxes=2168 margin>=2.4215e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[2.001,2.002] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919375106  kappa_-/kappa_+ >= 1.14921888
+C5 boxes=2187 margin>=2.4426e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[2.002,2.003] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919334547  kappa_-/kappa_+ >= 1.14916818
+C5 boxes=2143 margin>=2.2508e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[2.003,2.004] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919294073  kappa_-/kappa_+ >= 1.14911759
+C5 boxes=2169 margin>=9.7623e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[2.004,2.005] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919253682  kappa_-/kappa_+ >= 1.1490671
+C5 boxes=2145 margin>=1.3318e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[2.005,2.006] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919213374  kappa_-/kappa_+ >= 1.14901671
+C5 boxes=2136 margin>=2.7207e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[2.006,2.007] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919173149  kappa_-/kappa_+ >= 1.14896643
+C5 boxes=2092 margin>=1.5875e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[2.007,2.008] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919133006  kappa_-/kappa_+ >= 1.14891625
+C5 boxes=2083 margin>=4.7533e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[2.008,2.009] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919092947  kappa_-/kappa_+ >= 1.14886618
+C5 boxes=2068 margin>=7.6848e-05 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9502,0.9503] c=[2.009,2.01] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919052969  kappa_-/kappa_+ >= 1.14881621
+C5 boxes=2061 margin>=1.5526e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[1.99,1.991] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.91956383  kappa_-/kappa_+ >= 1.14945478
+C5 boxes=2302 margin>=2.1220e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[1.991,1.992] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919522427  kappa_-/kappa_+ >= 1.14940303
+C5 boxes=2294 margin>=1.2005e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[1.992,1.993] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919481111  kappa_-/kappa_+ >= 1.14935138
+C5 boxes=2260 margin>=8.7110e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[1.993,1.994] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919439881  kappa_-/kappa_+ >= 1.14929985
+C5 boxes=2229 margin>=1.0309e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[1.994,1.995] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919398736  kappa_-/kappa_+ >= 1.14924842
+C5 boxes=2230 margin>=3.1798e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[1.995,1.996] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919357677  kappa_-/kappa_+ >= 1.14919709
+C5 boxes=2195 margin>=3.6258e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[1.996,1.997] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919316704  kappa_-/kappa_+ >= 1.14914588
+C5 boxes=2178 margin>=1.3659e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[1.997,1.998] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919275815  kappa_-/kappa_+ >= 1.14909476
+C5 boxes=2168 margin>=1.5223e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[1.998,1.999] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919235011  kappa_-/kappa_+ >= 1.14904376
+C5 boxes=2152 margin>=8.2452e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[1.999,2] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919194292  kappa_-/kappa_+ >= 1.14899286
+C5 boxes=2144 margin>=1.5841e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[2,2.001] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919153657  kappa_-/kappa_+ >= 1.14894207
+C5 boxes=2132 margin>=2.1123e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[2.001,2.002] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919113106  kappa_-/kappa_+ >= 1.14889138
+C5 boxes=2148 margin>=1.9793e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[2.002,2.003] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919072638  kappa_-/kappa_+ >= 1.14884079
+C5 boxes=2137 margin>=5.0366e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[2.003,2.004] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919032255  kappa_-/kappa_+ >= 1.14879031
+C5 boxes=2094 margin>=5.7195e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[2.004,2.005] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918991954  kappa_-/kappa_+ >= 1.14873994
+C5 boxes=2118 margin>=3.9274e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[2.005,2.006] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918951736  kappa_-/kappa_+ >= 1.14868967
+C5 boxes=2073 margin>=1.1795e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[2.006,2.007] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918911601  kappa_-/kappa_+ >= 1.1486395
+C5 boxes=2085 margin>=7.6456e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[2.007,2.008] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918871549  kappa_-/kappa_+ >= 1.14858943
+C5 boxes=2025 margin>=4.3258e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[2.008,2.009] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918831579  kappa_-/kappa_+ >= 1.14853947
+C5 boxes=2015 margin>=5.3293e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9503,0.9504] c=[2.009,2.01] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.91879169  kappa_-/kappa_+ >= 1.14848961
+C5 boxes=1978 margin>=5.8986e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[1.99,1.991] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919300904  kappa_-/kappa_+ >= 1.14912613
+C5 boxes=2236 margin>=8.0593e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[1.991,1.992] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919259595  kappa_-/kappa_+ >= 1.14907449
+C5 boxes=2213 margin>=3.2217e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[1.992,1.993] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919218371  kappa_-/kappa_+ >= 1.14902296
+C5 boxes=2194 margin>=3.9951e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[1.993,1.994] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919177233  kappa_-/kappa_+ >= 1.14897154
+C5 boxes=2183 margin>=3.7953e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[1.994,1.995] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919136181  kappa_-/kappa_+ >= 1.14892022
+C5 boxes=2167 margin>=5.6433e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[1.995,1.996] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919095214  kappa_-/kappa_+ >= 1.14886901
+C5 boxes=2193 margin>=1.5470e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[1.996,1.997] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919054333  kappa_-/kappa_+ >= 1.14881791
+C5 boxes=2145 margin>=2.9170e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[1.997,1.998] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.919013536  kappa_-/kappa_+ >= 1.14876692
+C5 boxes=2134 margin>=1.0306e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[1.998,1.999] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918972824  kappa_-/kappa_+ >= 1.14871603
+C5 boxes=2121 margin>=3.5325e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[1.999,2] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918932196  kappa_-/kappa_+ >= 1.14866524
+C5 boxes=2107 margin>=2.0893e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[2,2.001] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918891652  kappa_-/kappa_+ >= 1.14861456
+C5 boxes=2094 margin>=3.5641e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[2.001,2.002] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918851192  kappa_-/kappa_+ >= 1.14856399
+C5 boxes=2117 margin>=1.1976e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[2.002,2.003] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918810815  kappa_-/kappa_+ >= 1.14851351
+C5 boxes=2049 margin>=2.9608e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[2.003,2.004] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918770522  kappa_-/kappa_+ >= 1.14846315
+C5 boxes=2046 margin>=1.4071e-02 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[2.004,2.005] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918730311  kappa_-/kappa_+ >= 1.14841288
+C5 boxes=2032 margin>=2.4888e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[2.005,2.006] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918690184  kappa_-/kappa_+ >= 1.14836273
+C5 boxes=1993 margin>=8.7370e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[2.006,2.007] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918650139  kappa_-/kappa_+ >= 1.14831267
+C5 boxes=1997 margin>=5.1893e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[2.007,2.008] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918610177  kappa_-/kappa_+ >= 1.14826272
+C5 boxes=1975 margin>=5.5292e-04 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[2.008,2.009] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918570296  kappa_-/kappa_+ >= 1.14821287
+C5 boxes=1967 margin>=1.4858e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9504,0.9505] c=[2.009,2.01] beta=4/5 part=53
+beta kappa_-/kappa_+ >= 0.918530497  kappa_-/kappa_+ >= 1.14816312
+C5 boxes=1938 margin>=1.0365e-03 second>=9.0000e+09 unproved=0
+RESULT part=53 PASS
+TILE a=[0.9495,0.9497] c=[1.99,1.992] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.920253966  kappa_-/kappa_+ >= 1.15031745
+C5 boxes=1292 margin>=1.5685e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9495,0.9497] c=[1.992,1.994] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.92017201  kappa_-/kappa_+ >= 1.15021501
+C5 boxes=1288 margin>=8.4001e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9495,0.9497] c=[1.994,1.996] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.920090395  kappa_-/kappa_+ >= 1.15011299
+C5 boxes=1283 margin>=1.4846e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9495,0.9497] c=[1.996,1.998] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.92000912  kappa_-/kappa_+ >= 1.1500114
+C5 boxes=1277 margin>=1.3969e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9495,0.9497] c=[1.998,2] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919928181  kappa_-/kappa_+ >= 1.14991022
+C5 boxes=1343 margin>=2.5827e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9495,0.9497] c=[2,2.002] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919847578  kappa_-/kappa_+ >= 1.14980947
+C5 boxes=1263 margin>=2.9199e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9495,0.9497] c=[2.002,2.004] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919767308  kappa_-/kappa_+ >= 1.14970913
+C5 boxes=1259 margin>=1.1252e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9495,0.9497] c=[2.004,2.006] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919687369  kappa_-/kappa_+ >= 1.14960921
+C5 boxes=1250 margin>=3.4342e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9495,0.9497] c=[2.006,2.008] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919607759  kappa_-/kappa_+ >= 1.14950969
+C5 boxes=1267 margin>=1.8888e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9495,0.9497] c=[2.008,2.01] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919528476  kappa_-/kappa_+ >= 1.14941059
+C5 boxes=1264 margin>=3.8115e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9497,0.9499] c=[1.99,1.992] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919727666  kappa_-/kappa_+ >= 1.14965958
+C5 boxes=1279 margin>=7.6271e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9497,0.9499] c=[1.992,1.994] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919646081  kappa_-/kappa_+ >= 1.1495576
+C5 boxes=1274 margin>=1.9040e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9497,0.9499] c=[1.994,1.996] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919564835  kappa_-/kappa_+ >= 1.14945604
+C5 boxes=1339 margin>=9.4532e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9497,0.9499] c=[1.996,1.998] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919483927  kappa_-/kappa_+ >= 1.1493549
+C5 boxes=1335 margin>=4.4160e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9497,0.9499] c=[1.998,2] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919403355  kappa_-/kappa_+ >= 1.14925419
+C5 boxes=1332 margin>=6.5985e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9497,0.9499] c=[2,2.002] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919323116  kappa_-/kappa_+ >= 1.14915389
+C5 boxes=1251 margin>=1.3781e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9497,0.9499] c=[2.002,2.004] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919243209  kappa_-/kappa_+ >= 1.14905401
+C5 boxes=1247 margin>=3.5157e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9497,0.9499] c=[2.004,2.006] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919163631  kappa_-/kappa_+ >= 1.14895453
+C5 boxes=1242 margin>=6.4940e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9497,0.9499] c=[2.006,2.008] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919084381  kappa_-/kappa_+ >= 1.14885547
+C5 boxes=1259 margin>=1.4084e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9497,0.9499] c=[2.008,2.01] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919005457  kappa_-/kappa_+ >= 1.14875682
+C5 boxes=1254 margin>=6.3673e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9499,0.9501] c=[1.99,1.992] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919201711  kappa_-/kappa_+ >= 1.14900213
+C5 boxes=1269 margin>=5.3672e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9499,0.9501] c=[1.992,1.994] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919120496  kappa_-/kappa_+ >= 1.14890062
+C5 boxes=1263 margin>=6.4804e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9499,0.9501] c=[1.994,1.996] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.919039619  kappa_-/kappa_+ >= 1.14879952
+C5 boxes=1330 margin>=2.0421e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9499,0.9501] c=[1.996,1.998] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918959078  kappa_-/kappa_+ >= 1.14869884
+C5 boxes=1325 margin>=3.8722e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9499,0.9501] c=[1.998,2] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918878871  kappa_-/kappa_+ >= 1.14859858
+C5 boxes=1322 margin>=2.7355e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9499,0.9501] c=[2,2.002] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918798996  kappa_-/kappa_+ >= 1.14849874
+C5 boxes=1240 margin>=9.1963e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9499,0.9501] c=[2.002,2.004] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918719452  kappa_-/kappa_+ >= 1.14839931
+C5 boxes=1234 margin>=9.2016e-04 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9499,0.9501] c=[2.004,2.006] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918640235  kappa_-/kappa_+ >= 1.14830029
+C5 boxes=1232 margin>=8.4507e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9499,0.9501] c=[2.006,2.008] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918561345  kappa_-/kappa_+ >= 1.14820168
+C5 boxes=1310 margin>=4.4505e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9499,0.9501] c=[2.008,2.01] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918482779  kappa_-/kappa_+ >= 1.14810347
+C5 boxes=1247 margin>=1.9490e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9501,0.9503] c=[1.99,1.992] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918676099  kappa_-/kappa_+ >= 1.14834512
+C5 boxes=1259 margin>=2.7281e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9501,0.9503] c=[1.992,1.994] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918595254  kappa_-/kappa_+ >= 1.14824406
+C5 boxes=1252 margin>=8.5486e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9501,0.9503] c=[1.994,1.996] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918514745  kappa_-/kappa_+ >= 1.14814343
+C5 boxes=1321 margin>=3.1497e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9501,0.9503] c=[1.996,1.998] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918434571  kappa_-/kappa_+ >= 1.14804321
+C5 boxes=1318 margin>=2.2090e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9501,0.9503] c=[1.998,2] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.91835473  kappa_-/kappa_+ >= 1.14794341
+C5 boxes=1233 margin>=3.6643e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9501,0.9503] c=[2,2.002] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918275219  kappa_-/kappa_+ >= 1.14784402
+C5 boxes=1230 margin>=4.7820e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9501,0.9503] c=[2.002,2.004] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918196037  kappa_-/kappa_+ >= 1.14774504
+C5 boxes=1225 margin>=8.6423e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9501,0.9503] c=[2.004,2.006] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918117181  kappa_-/kappa_+ >= 1.14764647
+C5 boxes=1304 margin>=3.1697e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9501,0.9503] c=[2.006,2.008] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.91803865  kappa_-/kappa_+ >= 1.14754831
+C5 boxes=1299 margin>=1.0538e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9501,0.9503] c=[2.008,2.01] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.917960442  kappa_-/kappa_+ >= 1.14745055
+C5 boxes=1240 margin>=4.3863e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9503,0.9505] c=[1.99,1.992] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918150831  kappa_-/kappa_+ >= 1.14768853
+C5 boxes=1247 margin>=5.8384e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9503,0.9505] c=[1.992,1.994] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.918070355  kappa_-/kappa_+ >= 1.14758794
+C5 boxes=1319 margin>=2.9443e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9503,0.9505] c=[1.994,1.996] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.917990215  kappa_-/kappa_+ >= 1.14748776
+C5 boxes=1316 margin>=5.7152e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9503,0.9505] c=[1.996,1.998] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.917910407  kappa_-/kappa_+ >= 1.147388
+C5 boxes=1312 margin>=6.6414e-04 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9503,0.9505] c=[1.998,2] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.917830931  kappa_-/kappa_+ >= 1.14728866
+C5 boxes=1224 margin>=5.2040e-03 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9503,0.9505] c=[2,2.002] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.917751784  kappa_-/kappa_+ >= 1.14718973
+C5 boxes=1222 margin>=1.7833e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9503,0.9505] c=[2.002,2.004] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.917672964  kappa_-/kappa_+ >= 1.1470912
+C5 boxes=1215 margin>=1.1203e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9503,0.9505] c=[2.004,2.006] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.917594469  kappa_-/kappa_+ >= 1.14699308
+C5 boxes=1297 margin>=4.9598e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9503,0.9505] c=[2.006,2.008] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.917516297  kappa_-/kappa_+ >= 1.14689537
+C5 boxes=1293 margin>=2.0565e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9503,0.9505] c=[2.008,2.01] beta=4/5 part=52
+beta kappa_-/kappa_+ >= 0.917438446  kappa_-/kappa_+ >= 1.14679805
+C5 boxes=1290 margin>=1.4082e-02 second>=9.0000e+09 unproved=0
+RESULT part=52 PASS
+TILE a=[0.9495,0.95] c=[1.99,1.995] beta=4/5 part=4
+beta kappa_-/kappa_+ >= 0.916023839  kappa_-/kappa_+ >= 1.14502979
+C4L boxes=3493 margin>=1.4735e-03 second>=1.0692e+01 unproved=0
+C4R boxes=96 margin>=1.5611e+00 second>=1.8059e+02 unproved=0
+RESULT part=4 PASS
+TILE a=[0.9495,0.95] c=[1.995,2] beta=4/5 part=4
+beta kappa_-/kappa_+ >= 0.915836257  kappa_-/kappa_+ >= 1.14479532
+C4L boxes=3466 margin>=1.0008e-03 second>=1.0792e+01 unproved=0
+C4R boxes=96 margin>=1.5777e+00 second>=1.8085e+02 unproved=0
+RESULT part=4 PASS
+TILE a=[0.9495,0.95] c=[2,2.005] beta=4/5 part=4
+beta kappa_-/kappa_+ >= 0.915650621  kappa_-/kappa_+ >= 1.14456327
+C4L boxes=3423 margin>=5.4608e-04 second>=1.0892e+01 unproved=0
+C4R boxes=96 margin>=1.5938e+00 second>=1.8109e+02 unproved=0
+RESULT part=4 PASS
+TILE a=[0.9495,0.95] c=[2.005,2.01] beta=4/5 part=4
+beta kappa_-/kappa_+ >= 0.915466901  kappa_-/kappa_+ >= 1.14433362
+C4L boxes=3364 margin>=8.5275e-04 second>=1.0991e+01 unproved=0
+C4R boxes=96 margin>=1.6094e+00 second>=1.8131e+02 unproved=0
+RESULT part=4 PASS
+TILE a=[0.95,0.9505] c=[1.99,1.995] beta=4/5 part=4
+beta kappa_-/kappa_+ >= 0.914715019  kappa_-/kappa_+ >= 1.14339377
+C4L boxes=3335 margin>=3.1676e-03 second>=1.0692e+01 unproved=0
+C4R boxes=96 margin>=1.8561e+00 second>=1.8690e+02 unproved=0
+RESULT part=4 PASS
+TILE a=[0.95,0.9505] c=[1.995,2] beta=4/5 part=4
+beta kappa_-/kappa_+ >= 0.914529712  kappa_-/kappa_+ >= 1.14316214
+C4L boxes=3275 margin>=2.7485e-03 second>=1.0792e+01 unproved=0
+C4R boxes=96 margin>=1.8723e+00 second>=1.8716e+02 unproved=0
+RESULT part=4 PASS
+TILE a=[0.95,0.9505] c=[2,2.005] beta=4/5 part=4
+beta kappa_-/kappa_+ >= 0.914346328  kappa_-/kappa_+ >= 1.14293291
+C4L boxes=3238 margin>=5.7887e-04 second>=1.0892e+01 unproved=0
+C4R boxes=96 margin>=1.8880e+00 second>=1.8740e+02 unproved=0
+RESULT part=4 PASS
+TILE a=[0.95,0.9505] c=[2.005,2.01] beta=4/5 part=4
+beta kappa_-/kappa_+ >= 0.914164837  kappa_-/kappa_+ >= 1.14270604
+C4L boxes=3217 margin>=6.6863e-03 second>=1.0991e+01 unproved=0
+C4R boxes=96 margin>=1.9032e+00 second>=1.8763e+02 unproved=0
+RESULT part=4 PASS
+TILE a=[0.9495,0.95] c=[1.99,1.995] beta=4/5 part=3
+beta kappa_-/kappa_+ >= 0.916023839  kappa_-/kappa_+ >= 1.14502979
+C3L boxes=19 margin>=5.6854e-02 second>=9.0000e+09 unproved=0
+C3R boxes=9 margin>=7.5374e-02 second>=9.0000e+09 unproved=0
+RESULT part=3 PASS
+TILE a=[0.9495,0.95] c=[1.995,2] beta=4/5 part=3
+beta kappa_-/kappa_+ >= 0.915836257  kappa_-/kappa_+ >= 1.14479532
+C3L boxes=19 margin>=4.3106e-02 second>=9.0000e+09 unproved=0
+C3R boxes=9 margin>=7.3307e-02 second>=9.0000e+09 unproved=0
+RESULT part=3 PASS
+TILE a=[0.9495,0.95] c=[2,2.005] beta=4/5 part=3
+beta kappa_-/kappa_+ >= 0.915650621  kappa_-/kappa_+ >= 1.14456327
+C3L boxes=19 margin>=2.8868e-02 second>=9.0000e+09 unproved=0
+C3R boxes=9 margin>=7.1230e-02 second>=9.0000e+09 unproved=0
+RESULT part=3 PASS
+TILE a=[0.9495,0.95] c=[2.005,2.01] beta=4/5 part=3
+beta kappa_-/kappa_+ >= 0.915466901  kappa_-/kappa_+ >= 1.14433362
+C3L boxes=19 margin>=1.4118e-02 second>=9.0000e+09 unproved=0
+C3R boxes=9 margin>=6.9143e-02 second>=9.0000e+09 unproved=0
+RESULT part=3 PASS
+TILE a=[0.95,0.9505] c=[1.99,1.995] beta=4/5 part=3
+beta kappa_-/kappa_+ >= 0.914715019  kappa_-/kappa_+ >= 1.14339377
+C3L boxes=19 margin>=1.7344e-01 second>=9.0000e+09 unproved=0
+C3R boxes=9 margin>=8.0957e-02 second>=9.0000e+09 unproved=0
+RESULT part=3 PASS
+TILE a=[0.95,0.9505] c=[1.995,2] beta=4/5 part=3
+beta kappa_-/kappa_+ >= 0.914529712  kappa_-/kappa_+ >= 1.14316214
+C3L boxes=19 margin>=1.5668e-01 second>=9.0000e+09 unproved=0
+C3R boxes=9 margin>=7.8869e-02 second>=9.0000e+09 unproved=0
+RESULT part=3 PASS
+TILE a=[0.95,0.9505] c=[2,2.005] beta=4/5 part=3
+beta kappa_-/kappa_+ >= 0.914346328  kappa_-/kappa_+ >= 1.14293291
+C3L boxes=19 margin>=1.2237e-01 second>=9.0000e+09 unproved=0
+C3R boxes=9 margin>=7.6771e-02 second>=9.0000e+09 unproved=0
+RESULT part=3 PASS
+TILE a=[0.95,0.9505] c=[2.005,2.01] beta=4/5 part=3
+beta kappa_-/kappa_+ >= 0.914164837  kappa_-/kappa_+ >= 1.14270604
+C3L boxes=19 margin>=8.7123e-02 second>=9.0000e+09 unproved=0
+C3R boxes=9 margin>=7.4663e-02 second>=9.0000e+09 unproved=0
+RESULT part=3 PASS
+TILE a=[0.9495,0.9497] c=[1.99,1.992] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.920253966  kappa_-/kappa_+ >= 1.15031745
+C5 boxes=356 margin>=3.2227e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9495,0.9497] c=[1.992,1.994] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.92017201  kappa_-/kappa_+ >= 1.15021501
+C5 boxes=356 margin>=3.4047e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9495,0.9497] c=[1.994,1.996] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.920090395  kappa_-/kappa_+ >= 1.15011299
+C5 boxes=355 margin>=1.9666e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9495,0.9497] c=[1.996,1.998] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.92000912  kappa_-/kappa_+ >= 1.1500114
+C5 boxes=362 margin>=6.5590e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9495,0.9497] c=[1.998,2] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919928181  kappa_-/kappa_+ >= 1.14991022
+C5 boxes=353 margin>=3.9432e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9495,0.9497] c=[2,2.002] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919847578  kappa_-/kappa_+ >= 1.14980947
+C5 boxes=352 margin>=4.1203e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9495,0.9497] c=[2.002,2.004] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919767308  kappa_-/kappa_+ >= 1.14970913
+C5 boxes=352 margin>=4.2961e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9495,0.9497] c=[2.004,2.006] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919687369  kappa_-/kappa_+ >= 1.14960921
+C5 boxes=352 margin>=4.4708e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9495,0.9497] c=[2.006,2.008] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919607759  kappa_-/kappa_+ >= 1.14950969
+C5 boxes=351 margin>=4.6443e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9495,0.9497] c=[2.008,2.01] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919528476  kappa_-/kappa_+ >= 1.14941059
+C5 boxes=385 margin>=7.9513e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9497,0.9499] c=[1.99,1.992] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919727666  kappa_-/kappa_+ >= 1.14965958
+C5 boxes=362 margin>=6.9894e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9497,0.9499] c=[1.992,1.994] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919646081  kappa_-/kappa_+ >= 1.1495576
+C5 boxes=353 margin>=3.1226e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9497,0.9499] c=[1.994,1.996] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919564835  kappa_-/kappa_+ >= 1.14945604
+C5 boxes=352 margin>=3.3032e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9497,0.9499] c=[1.996,1.998] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919483927  kappa_-/kappa_+ >= 1.1493549
+C5 boxes=352 margin>=3.4827e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9497,0.9499] c=[1.998,2] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919403355  kappa_-/kappa_+ >= 1.14925419
+C5 boxes=352 margin>=3.6609e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9497,0.9499] c=[2,2.002] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919323116  kappa_-/kappa_+ >= 1.14915389
+C5 boxes=386 margin>=8.1965e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9497,0.9499] c=[2.002,2.004] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919243209  kappa_-/kappa_+ >= 1.14905401
+C5 boxes=384 margin>=6.0791e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9497,0.9499] c=[2.004,2.006] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919163631  kappa_-/kappa_+ >= 1.14895453
+C5 boxes=349 margin>=4.1886e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9497,0.9499] c=[2.006,2.008] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919084381  kappa_-/kappa_+ >= 1.14885547
+C5 boxes=349 margin>=4.3622e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9497,0.9499] c=[2.008,2.01] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919005457  kappa_-/kappa_+ >= 1.14875682
+C5 boxes=349 margin>=4.5347e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9499,0.9501] c=[1.99,1.992] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919201711  kappa_-/kappa_+ >= 1.14900213
+C5 boxes=352 margin>=2.6985e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9499,0.9501] c=[1.992,1.994] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919120496  kappa_-/kappa_+ >= 1.14890062
+C5 boxes=386 margin>=7.8500e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9499,0.9501] c=[1.994,1.996] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.919039619  kappa_-/kappa_+ >= 1.14879952
+C5 boxes=385 margin>=8.0340e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9499,0.9501] c=[1.996,1.998] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918959078  kappa_-/kappa_+ >= 1.14869884
+C5 boxes=349 margin>=3.2403e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9499,0.9501] c=[1.998,2] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918878871  kappa_-/kappa_+ >= 1.14859858
+C5 boxes=349 margin>=3.4186e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9499,0.9501] c=[2,2.002] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918798996  kappa_-/kappa_+ >= 1.14849874
+C5 boxes=349 margin>=3.5958e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9499,0.9501] c=[2.002,2.004] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918719452  kappa_-/kappa_+ >= 1.14839931
+C5 boxes=349 margin>=3.7718e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9499,0.9501] c=[2.004,2.006] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918640235  kappa_-/kappa_+ >= 1.14830029
+C5 boxes=348 margin>=1.3063e-03 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9499,0.9501] c=[2.006,2.008] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918561345  kappa_-/kappa_+ >= 1.14820168
+C5 boxes=348 margin>=4.1205e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9499,0.9501] c=[2.008,2.01] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918482779  kappa_-/kappa_+ >= 1.14810347
+C5 boxes=345 margin>=8.6032e-03 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9501,0.9503] c=[1.99,1.992] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918676099  kappa_-/kappa_+ >= 1.14834512
+C5 boxes=349 margin>=2.4969e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9501,0.9503] c=[1.992,1.994] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918595254  kappa_-/kappa_+ >= 1.14824406
+C5 boxes=349 margin>=2.6787e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9501,0.9503] c=[1.994,1.996] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918514745  kappa_-/kappa_+ >= 1.14814343
+C5 boxes=349 margin>=2.8594e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9501,0.9503] c=[1.996,1.998] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918434571  kappa_-/kappa_+ >= 1.14804321
+C5 boxes=348 margin>=1.8802e-03 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9501,0.9503] c=[1.998,2] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.91835473  kappa_-/kappa_+ >= 1.14794341
+C5 boxes=348 margin>=3.2175e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9501,0.9503] c=[2,2.002] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918275219  kappa_-/kappa_+ >= 1.14784402
+C5 boxes=348 margin>=3.3948e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9501,0.9503] c=[2.002,2.004] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918196037  kappa_-/kappa_+ >= 1.14774504
+C5 boxes=345 margin>=6.2090e-02 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9501,0.9503] c=[2.004,2.006] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918117181  kappa_-/kappa_+ >= 1.14764647
+C5 boxes=343 margin>=2.0889e-02 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9501,0.9503] c=[2.006,2.008] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.91803865  kappa_-/kappa_+ >= 1.14754831
+C5 boxes=343 margin>=4.8030e-02 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9501,0.9503] c=[2.008,2.01] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.917960442  kappa_-/kappa_+ >= 1.14745055
+C5 boxes=340 margin>=6.9243e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9503,0.9505] c=[1.99,1.992] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918150831  kappa_-/kappa_+ >= 1.14768853
+C5 boxes=348 margin>=2.4426e-02 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9503,0.9505] c=[1.992,1.994] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.918070355  kappa_-/kappa_+ >= 1.14758794
+C5 boxes=348 margin>=2.5190e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9503,0.9505] c=[1.994,1.996] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.917990215  kappa_-/kappa_+ >= 1.14748776
+C5 boxes=347 margin>=6.5306e-02 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9503,0.9505] c=[1.996,1.998] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.917910407  kappa_-/kappa_+ >= 1.147388
+C5 boxes=346 margin>=2.8797e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9503,0.9505] c=[1.998,2] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.917830931  kappa_-/kappa_+ >= 1.14728866
+C5 boxes=344 margin>=9.7567e-03 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9503,0.9505] c=[2,2.002] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.917751784  kappa_-/kappa_+ >= 1.14718973
+C5 boxes=344 margin>=3.7455e-02 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9503,0.9505] c=[2.002,2.004] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.917672964  kappa_-/kappa_+ >= 1.1470912
+C5 boxes=342 margin>=1.0149e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9503,0.9505] c=[2.004,2.006] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.917594469  kappa_-/kappa_+ >= 1.14699308
+C5 boxes=342 margin>=9.2214e-02 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9503,0.9505] c=[2.006,2.008] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.917516297  kappa_-/kappa_+ >= 1.14689537
+C5 boxes=342 margin>=1.1927e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9503,0.9505] c=[2.008,2.01] beta=4/5 part=51
+beta kappa_-/kappa_+ >= 0.917438446  kappa_-/kappa_+ >= 1.14679805
+C5 boxes=342 margin>=1.4613e-01 second>=9.0000e+09 unproved=0
+RESULT part=51 PASS
+TILE a=[0.9495,0.9497] c=[1.99,1.992] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.920253966  kappa_-/kappa_+ >= 1.15031745
+C5 boxes=43 margin>=1.5130e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9495,0.9497] c=[1.992,1.994] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.92017201  kappa_-/kappa_+ >= 1.15021501
+C5 boxes=43 margin>=1.5142e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9495,0.9497] c=[1.994,1.996] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.920090395  kappa_-/kappa_+ >= 1.15011299
+C5 boxes=43 margin>=1.5153e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9495,0.9497] c=[1.996,1.998] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.92000912  kappa_-/kappa_+ >= 1.1500114
+C5 boxes=43 margin>=1.5163e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9495,0.9497] c=[1.998,2] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919928181  kappa_-/kappa_+ >= 1.14991022
+C5 boxes=43 margin>=1.5172e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9495,0.9497] c=[2,2.002] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919847578  kappa_-/kappa_+ >= 1.14980947
+C5 boxes=43 margin>=1.5181e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9495,0.9497] c=[2.002,2.004] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919767308  kappa_-/kappa_+ >= 1.14970913
+C5 boxes=43 margin>=1.5188e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9495,0.9497] c=[2.004,2.006] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919687369  kappa_-/kappa_+ >= 1.14960921
+C5 boxes=43 margin>=1.5194e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9495,0.9497] c=[2.006,2.008] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919607759  kappa_-/kappa_+ >= 1.14950969
+C5 boxes=43 margin>=1.5200e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9495,0.9497] c=[2.008,2.01] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919528476  kappa_-/kappa_+ >= 1.14941059
+C5 boxes=43 margin>=1.5204e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9497,0.9499] c=[1.99,1.992] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919727666  kappa_-/kappa_+ >= 1.14965958
+C5 boxes=43 margin>=1.7481e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9497,0.9499] c=[1.992,1.994] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919646081  kappa_-/kappa_+ >= 1.1495576
+C5 boxes=43 margin>=1.7486e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9497,0.9499] c=[1.994,1.996] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919564835  kappa_-/kappa_+ >= 1.14945604
+C5 boxes=43 margin>=1.7490e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9497,0.9499] c=[1.996,1.998] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919483927  kappa_-/kappa_+ >= 1.1493549
+C5 boxes=43 margin>=1.7493e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9497,0.9499] c=[1.998,2] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919403355  kappa_-/kappa_+ >= 1.14925419
+C5 boxes=43 margin>=1.7495e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9497,0.9499] c=[2,2.002] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919323116  kappa_-/kappa_+ >= 1.14915389
+C5 boxes=43 margin>=3.3800e-03 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9497,0.9499] c=[2.002,2.004] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919243209  kappa_-/kappa_+ >= 1.14905401
+C5 boxes=43 margin>=6.8106e-03 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9497,0.9499] c=[2.004,2.006] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919163631  kappa_-/kappa_+ >= 1.14895453
+C5 boxes=43 margin>=1.0187e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9497,0.9499] c=[2.006,2.008] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919084381  kappa_-/kappa_+ >= 1.14885547
+C5 boxes=43 margin>=1.3512e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9497,0.9499] c=[2.008,2.01] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919005457  kappa_-/kappa_+ >= 1.14875682
+C5 boxes=43 margin>=1.6786e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9499,0.9501] c=[1.99,1.992] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919201711  kappa_-/kappa_+ >= 1.14900213
+C5 boxes=43 margin>=5.2401e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9499,0.9501] c=[1.992,1.994] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919120496  kappa_-/kappa_+ >= 1.14890062
+C5 boxes=43 margin>=5.5640e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9499,0.9501] c=[1.994,1.996] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.919039619  kappa_-/kappa_+ >= 1.14879952
+C5 boxes=43 margin>=5.8828e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9499,0.9501] c=[1.996,1.998] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918959078  kappa_-/kappa_+ >= 1.14869884
+C5 boxes=43 margin>=6.1966e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9499,0.9501] c=[1.998,2] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918878871  kappa_-/kappa_+ >= 1.14859858
+C5 boxes=43 margin>=6.5056e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9499,0.9501] c=[2,2.002] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918798996  kappa_-/kappa_+ >= 1.14849874
+C5 boxes=43 margin>=6.8099e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9499,0.9501] c=[2.002,2.004] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918719452  kappa_-/kappa_+ >= 1.14839931
+C5 boxes=43 margin>=7.1095e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9499,0.9501] c=[2.004,2.006] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918640235  kappa_-/kappa_+ >= 1.14830029
+C5 boxes=43 margin>=7.4044e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9499,0.9501] c=[2.006,2.008] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918561345  kappa_-/kappa_+ >= 1.14820168
+C5 boxes=43 margin>=7.6948e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9499,0.9501] c=[2.008,2.01] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918482779  kappa_-/kappa_+ >= 1.14810347
+C5 boxes=43 margin>=7.9809e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9501,0.9503] c=[1.99,1.992] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918676099  kappa_-/kappa_+ >= 1.14834512
+C5 boxes=43 margin>=1.1329e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9501,0.9503] c=[1.992,1.994] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918595254  kappa_-/kappa_+ >= 1.14824406
+C5 boxes=43 margin>=1.1613e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9501,0.9503] c=[1.994,1.996] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918514745  kappa_-/kappa_+ >= 1.14814343
+C5 boxes=43 margin>=1.1892e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9501,0.9503] c=[1.996,1.998] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918434571  kappa_-/kappa_+ >= 1.14804321
+C5 boxes=43 margin>=1.2166e-01 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9501,0.9503] c=[1.998,2] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.91835473  kappa_-/kappa_+ >= 1.14794341
+C5 boxes=42 margin>=1.8459e-03 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9501,0.9503] c=[2,2.002] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918275219  kappa_-/kappa_+ >= 1.14784402
+C5 boxes=42 margin>=4.2616e-03 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9501,0.9503] c=[2.002,2.004] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918196037  kappa_-/kappa_+ >= 1.14774504
+C5 boxes=42 margin>=6.6453e-03 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9501,0.9503] c=[2.004,2.006] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918117181  kappa_-/kappa_+ >= 1.14764647
+C5 boxes=42 margin>=8.9976e-03 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9501,0.9503] c=[2.006,2.008] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.91803865  kappa_-/kappa_+ >= 1.14754831
+C5 boxes=42 margin>=1.1318e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9501,0.9503] c=[2.008,2.01] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.917960442  kappa_-/kappa_+ >= 1.14745055
+C5 boxes=42 margin>=1.3607e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9503,0.9505] c=[1.99,1.992] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918150831  kappa_-/kappa_+ >= 1.14768853
+C5 boxes=42 margin>=4.1098e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9503,0.9505] c=[1.992,1.994] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.918070355  kappa_-/kappa_+ >= 1.14758794
+C5 boxes=42 margin>=4.3416e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9503,0.9505] c=[1.994,1.996] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.917990215  kappa_-/kappa_+ >= 1.14748776
+C5 boxes=42 margin>=4.5703e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9503,0.9505] c=[1.996,1.998] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.917910407  kappa_-/kappa_+ >= 1.147388
+C5 boxes=42 margin>=4.7959e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9503,0.9505] c=[1.998,2] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.917830931  kappa_-/kappa_+ >= 1.14728866
+C5 boxes=42 margin>=5.0184e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9503,0.9505] c=[2,2.002] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.917751784  kappa_-/kappa_+ >= 1.14718973
+C5 boxes=42 margin>=5.2380e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9503,0.9505] c=[2.002,2.004] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.917672964  kappa_-/kappa_+ >= 1.1470912
+C5 boxes=42 margin>=5.4548e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9503,0.9505] c=[2.004,2.006] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.917594469  kappa_-/kappa_+ >= 1.14699308
+C5 boxes=42 margin>=5.6686e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9503,0.9505] c=[2.006,2.008] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.917516297  kappa_-/kappa_+ >= 1.14689537
+C5 boxes=42 margin>=5.8795e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9503,0.9505] c=[2.008,2.01] beta=4/5 part=50
+beta kappa_-/kappa_+ >= 0.917438446  kappa_-/kappa_+ >= 1.14679805
+C5 boxes=42 margin>=6.0876e-02 second>=9.0000e+09 unproved=0
+RESULT part=50 PASS
+TILE a=[0.9495,0.95] c=[1.99,1.995] beta=4/5 part=2
+beta kappa_-/kappa_+ >= 0.916023839  kappa_-/kappa_+ >= 1.14502979
+C2 boxes=2 margin>=1.4943e-02 second>=9.0000e+09 unproved=0
+RESULT part=2 PASS
+TILE a=[0.9495,0.95] c=[1.995,2] beta=4/5 part=2
+beta kappa_-/kappa_+ >= 0.915836257  kappa_-/kappa_+ >= 1.14479532
+C2 boxes=2 margin>=1.4980e-02 second>=9.0000e+09 unproved=0
+RESULT part=2 PASS
+TILE a=[0.9495,0.95] c=[2,2.005] beta=4/5 part=2
+beta kappa_-/kappa_+ >= 0.915650621  kappa_-/kappa_+ >= 1.14456327
+C2 boxes=2 margin>=1.5017e-02 second>=9.0000e+09 unproved=0
+RESULT part=2 PASS
+TILE a=[0.9495,0.95] c=[2.005,2.01] beta=4/5 part=2
+beta kappa_-/kappa_+ >= 0.915466901  kappa_-/kappa_+ >= 1.14433362
+C2 boxes=2 margin>=1.5052e-02 second>=9.0000e+09 unproved=0
+RESULT part=2 PASS
+TILE a=[0.95,0.9505] c=[1.99,1.995] beta=4/5 part=2
+beta kappa_-/kappa_+ >= 0.914715019  kappa_-/kappa_+ >= 1.14339377
+C2 boxes=2 margin>=1.4679e-02 second>=9.0000e+09 unproved=0
+RESULT part=2 PASS
+TILE a=[0.95,0.9505] c=[1.995,2] beta=4/5 part=2
+beta kappa_-/kappa_+ >= 0.914529712  kappa_-/kappa_+ >= 1.14316214
+C2 boxes=2 margin>=1.4716e-02 second>=9.0000e+09 unproved=0
+RESULT part=2 PASS
+TILE a=[0.95,0.9505] c=[2,2.005] beta=4/5 part=2
+beta kappa_-/kappa_+ >= 0.914346328  kappa_-/kappa_+ >= 1.14293291
+C2 boxes=2 margin>=1.4752e-02 second>=9.0000e+09 unproved=0
+RESULT part=2 PASS
+TILE a=[0.95,0.9505] c=[2.005,2.01] beta=4/5 part=2
+beta kappa_-/kappa_+ >= 0.914164837  kappa_-/kappa_+ >= 1.14270604
+C2 boxes=2 margin>=1.4787e-02 second>=9.0000e+09 unproved=0
+RESULT part=2 PASS
+TILE a=[0.9495,0.95] c=[1.99,1.995] beta=4/5 part=1
+beta kappa_-/kappa_+ >= 0.916023839  kappa_-/kappa_+ >= 1.14502979
+C1 boxes=1 margin>=8.5829e-03 second>=5.3009e-02 unproved=0
+RESULT part=1 PASS
+TILE a=[0.9495,0.95] c=[1.995,2] beta=4/5 part=1
+beta kappa_-/kappa_+ >= 0.915836257  kappa_-/kappa_+ >= 1.14479532
+C1 boxes=1 margin>=8.7227e-03 second>=5.3439e-02 unproved=0
+RESULT part=1 PASS
+TILE a=[0.9495,0.95] c=[2,2.005] beta=4/5 part=1
+beta kappa_-/kappa_+ >= 0.915650621  kappa_-/kappa_+ >= 1.14456327
+C1 boxes=1 margin>=8.8607e-03 second>=5.3864e-02 unproved=0
+RESULT part=1 PASS
+TILE a=[0.9495,0.95] c=[2.005,2.01] beta=4/5 part=1
+beta kappa_-/kappa_+ >= 0.915466901  kappa_-/kappa_+ >= 1.14433362
+C1 boxes=1 margin>=8.9971e-03 second>=5.4284e-02 unproved=0
+RESULT part=1 PASS
+TILE a=[0.95,0.9505] c=[1.99,1.995] beta=4/5 part=1
+beta kappa_-/kappa_+ >= 0.914715019  kappa_-/kappa_+ >= 1.14339377
+C1 boxes=1 margin>=8.5845e-03 second>=5.2959e-02 unproved=0
+RESULT part=1 PASS
+TILE a=[0.95,0.9505] c=[1.995,2] beta=4/5 part=1
+beta kappa_-/kappa_+ >= 0.914529712  kappa_-/kappa_+ >= 1.14316214
+C1 boxes=1 margin>=8.7244e-03 second>=5.3390e-02 unproved=0
+RESULT part=1 PASS
+TILE a=[0.95,0.9505] c=[2,2.005] beta=4/5 part=1
+beta kappa_-/kappa_+ >= 0.914346328  kappa_-/kappa_+ >= 1.14293291
+C1 boxes=1 margin>=8.8624e-03 second>=5.3816e-02 unproved=0
+RESULT part=1 PASS
+TILE a=[0.95,0.9505] c=[2.005,2.01] beta=4/5 part=1
+beta kappa_-/kappa_+ >= 0.914164837  kappa_-/kappa_+ >= 1.14270604
+C1 boxes=1 margin>=8.9988e-03 second>=5.4237e-02 unproved=0
+RESULT part=1 PASS

@@ -1,0 +1,28 @@
+bash full_check.sh /absolute/job/dir 28
+part 1 tiles 8 uncovered cells 0
+part 2 tiles 8 uncovered cells 0
+part 3 tiles 8 uncovered cells 0
+part 4 tiles 8 uncovered cells 0
+part 50 tiles 50 uncovered cells 0
+part 51 tiles 50 uncovered cells 0
+part 52 tiles 50 uncovered cells 0
+part 53 tiles 200 uncovered cells 0
+COVER PASS
+PASS damping below kappa_+: (4/5) kappa_-/kappa_+ <= 0.924543
+PASS damping below kappa_c: (4/5) kappa_-/kappa_c <= 0.148034
+PASS photon sphere inside (1, r_c): r_ph in [1.426191, 1.441622]
+PASS trapping rate: (gamma_0/kappa_-)^2 >= 5.887621, so gamma_0 > (12/5) kappa_-
+PASS l(l+1) + r f' > 0 for l >= 1: r f' in [-0.310045, 0.169317]
+PASS cut 42 kappa_+ against 1.1 s_c, l <= 3: (42 kappa_+)^2 > 1.21 * 12 * U_ph
+PASS cut 42 kappa_+ against 1.1 s_c, l >= 4: (42 kappa_+)^2 < 1.21 * 20 * U_ph
+INFO Q^2/M^2 in [1.081951, 1.085740], Lambda M^2 in [0.178889, 0.180464], kappa_-/kappa_+ in [1.147725, 1.155679]
+INFO kappa_-/kappa_c <= 0.185042, U_ph in [0.013265, 0.014917], kappa_+ in [0.011314, 0.011705]
+ALL PASS
+O2 fma=0 hwsqrt=0 x87=0
+O2 undefined: __cxa_finalize@GLIBC_2.2.5 exit@GLIBC_2.2.5 fegetround@GLIBC_2.2.5 fesetround@GLIBC_2.2.5 free@GLIBC_2.2.5 __gmon_start__ _ITM_deregisterTMCloneTable _ITM_registerTMCloneTable __libc_start_main@GLIBC_2.34 malloc@GLIBC_2.2.5 __printf_chk@GLIBC_2.3.4 __stack_chk_fail@GLIBC_2.4 strchr@GLIBC_2.2.5 __strcpy_chk@GLIBC_2.3.4 strlen@GLIBC_2.2.5 strtod@GLIBC_2.2.5 strtol@GLIBC_2.2.5 __vfprintf_chk@GLIBC_2.3.4 
+O2 tiles=382 PASS=382 subboxes=560651
+O0 fma=0 hwsqrt=0 x87=0
+O0 undefined: atoi@GLIBC_2.2.5 __cxa_finalize@GLIBC_2.2.5 exit@GLIBC_2.2.5 fegetround@GLIBC_2.2.5 fesetround@GLIBC_2.2.5 free@GLIBC_2.2.5 __gmon_start__ _ITM_deregisterTMCloneTable _ITM_registerTMCloneTable __libc_start_main@GLIBC_2.34 malloc@GLIBC_2.2.5 printf@GLIBC_2.2.5 __stack_chk_fail@GLIBC_2.4 strchr@GLIBC_2.2.5 strcpy@GLIBC_2.2.5 strlen@GLIBC_2.2.5 strtod@GLIBC_2.2.5 vprintf@GLIBC_2.2.5 
+O0 tiles=382 PASS=382 subboxes=560651
+O0 == O2 byte-identical
+FULL CHECK PASS: 382 of 382 tiles pass at both levels and match the record

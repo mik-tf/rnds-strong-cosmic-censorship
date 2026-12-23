@@ -1,0 +1,10 @@
+PASS damping below kappa_+: (4/5) kappa_-/kappa_+ <= 0.924543
+PASS damping below kappa_c: (4/5) kappa_-/kappa_c <= 0.148034
+PASS photon sphere inside (1, r_c): r_ph in [1.426191, 1.441622]
+PASS trapping rate: (gamma_0/kappa_-)^2 >= 5.887621, so gamma_0 > (12/5) kappa_-
+PASS l(l+1) + r f' > 0 for l >= 1: r f' in [-0.310045, 0.169317]
+PASS cut 42 kappa_+ against 1.1 s_c, l <= 3: (42 kappa_+)^2 > 1.21 * 12 * U_ph
+PASS cut 42 kappa_+ against 1.1 s_c, l >= 4: (42 kappa_+)^2 < 1.21 * 20 * U_ph
+INFO Q^2/M^2 in [1.081951, 1.085740], Lambda M^2 in [0.178889, 0.180464], kappa_-/kappa_+ in [1.147725, 1.155679]
+INFO kappa_-/kappa_c <= 0.185042, U_ph in [0.013265, 0.014917], kappa_+ in [0.011314, 0.011705]
+ALL PASS

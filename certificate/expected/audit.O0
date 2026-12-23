@@ -1,0 +1,2 @@
+O0 fma=0 hwsqrt=0 x87=0
+O0 undefined: atoi@GLIBC_2.2.5 __cxa_finalize@GLIBC_2.2.5 exit@GLIBC_2.2.5 fegetround@GLIBC_2.2.5 fesetround@GLIBC_2.2.5 free@GLIBC_2.2.5 __gmon_start__ _ITM_deregisterTMCloneTable _ITM_registerTMCloneTable __libc_start_main@GLIBC_2.34 malloc@GLIBC_2.2.5 printf@GLIBC_2.2.5 __stack_chk_fail@GLIBC_2.4 strchr@GLIBC_2.2.5 strcpy@GLIBC_2.2.5 strlen@GLIBC_2.2.5 strtod@GLIBC_2.2.5 vprintf@GLIBC_2.2.5 

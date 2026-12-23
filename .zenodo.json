@@ -1,0 +1,36 @@
+{
+  "title": "A quasinormal-mode free strip and linear scalar strong cosmic censorship on an open family of Reissner-Nordström-de Sitter black holes",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/rnds-strong-cosmic-censorship",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24285821",
+      "relation": "continues",
+      "scheme": "doi"
+    }
+  ],
+  "description": "The paper studies the linear massless scalar wave equation on the Reissner-Nordström-de Sitter black holes with horizons at r = a, 1 and c, for every (a, c) in [0.9495, 0.9505] x [1.99, 2.01]. It proves, with computer assistance, that for every angular momentum the only quasinormal mode with Im ω ≥ -(4/5) κ_- is the simple constant mode, where κ_- is the surface gravity of the Cauchy horizon. An analytic argument treats large frequencies and angular momenta, and a C99 program with directed rounding certifies the remaining bounded set. By the theorem of Hintz and Vasy, solutions with smooth initial data then extend across the Cauchy horizon with locally square integrable first derivatives, so the linear scalar analogue of the Christodoulou formulation of strong cosmic censorship, for smooth data, fails on the whole family. The result extends the gap 3/5 obtained by Neko2333OWO at the single point (19/20, 1, 2). Nothing is proved about the nonlinear Einstein equations or about rough data.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "quasinormal modes",
+    "strong cosmic censorship",
+    "Reissner-Nordström-de Sitter",
+    "Cauchy horizon",
+    "computer-assisted proof",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}
