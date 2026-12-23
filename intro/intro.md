@@ -18,7 +18,7 @@ header_title: "Can a charged black hole hide its own breakdown?"
 
 **Keywords.** black holes; strong cosmic censorship; quasinormal modes; computer-assisted proof; introductory text.
 
-*Version 1.0, 2026-12-23. This work is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25582453](https://doi.org/10.5281/zenodo.25582453). CC BY 4.0.*
 
 # A horizon behind the horizon {#sec.horizon .unnumbered}
 

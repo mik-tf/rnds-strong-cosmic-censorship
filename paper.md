@@ -27,7 +27,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** quasinormal modes; strong cosmic censorship; Reissner-Nordström-de Sitter; Cauchy horizon; spectral gap; computer-assisted proof; interval arithmetic.
 
-*Version 1.0, 2026-12-23. This work is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25582453](https://doi.org/10.5281/zenodo.25582453). CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -362,7 +362,7 @@ The analysis of Hintz and Vasy [HV] reduced the regularity question to a spectra
 
 # Code and data {#sec.code .unnumbered}
 
-The computation is contained in the folder `certificate/`. File names in this section are relative to the folder that holds this paper. The C99 source is `certificate/cert_rnds_scc_box.c`, and `certificate/box_tiles.txt` lists the 382 tiles. The recorded output hashes and the two disassembly audits are in `certificate/expected/`. The exact check of Table 1 is `certificate/exact/box_constants.py`, and the floating-point script is `certificate/chebyshev/box_modes.py`. The code and data are archived at https://github.com/mik-tf/rnds-strong-cosmic-censorship; the archived DOI is added in version 1.0.1.
+The computation is contained in the folder `certificate/`. File names in this section are relative to the folder that holds this paper. The C99 source is `certificate/cert_rnds_scc_box.c`, and `certificate/box_tiles.txt` lists the 382 tiles. The recorded output hashes and the two disassembly audits are in `certificate/expected/`. The exact check of Table 1 is `certificate/exact/box_constants.py`, and the floating-point script is `certificate/chebyshev/box_modes.py`. The code and data are archived at https://github.com/mik-tf/rnds-strong-cosmic-censorship (DOI: 10.5281/zenodo.25582453).
 
 Inside `certificate/`, the command `make fast` runs the exact check of Table 1 and one tile of each of the eight parts at both optimisation levels, and compares the outputs with the record. It takes about a minute with 8 processes, and it checks the set-up on 8 of the 382 tiles, not the theorem. The command `make full` checks that the tiles cover the box and every frequency region, runs all 382 tiles at both levels, compares every output with the record and repeats the disassembly audit. This is the run that Theorem \ref{thm.strip} rests on. It took 20 minutes with 28 processes on a 2.0 GHz Intel Xeon processor. The command `make chebyshev` repeats the floating-point comparison at 21 points, and `make sums` checks the hashes of the files.
 
