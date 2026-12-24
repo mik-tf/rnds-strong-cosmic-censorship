@@ -12,7 +12,7 @@ The timeline from the start of the work to the present draft, each step with its
 | 2026-12-22 | Release preparation: paper and introduction rewritten to the house format, figure, literature search note, PDFs. | in the history |
 | 2026-12-23 | New theorem: open box of parameters and gap 4/5, certified on 382 tiles. | d39b5d05 |
 | 2026-12-23 | Paper, introduction, figures and certificate folder rewritten for the new theorem; full certificate replayed on a second machine. | fe8501e7 |
-| 2026-12-23 | Referee round 8: table margins rounded down, related certified modes cited, C library rounding stated, fresh news check. | the commit named in referee-r8-2026-12-23.md |
+| 2026-12-23 | Referee round 8: table margins rounded down, related certified modes cited, C library rounding stated, fresh news check. | 7579e4701fa1a096862eee072695024eae2c016e |
 
 ## Authorship
 

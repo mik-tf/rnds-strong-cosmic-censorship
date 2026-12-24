@@ -2,7 +2,7 @@
 title: "A quasinormal-mode free strip and linear scalar strong cosmic censorship on an open family of Reissner-Nordström-de Sitter black holes"
 author: "Michaël Perreault"
 description: "A computer-assisted proof that no quasinormal mode other than the constant lies above four fifths of the surface gravity of the Cauchy horizon, uniformly on an open two-parameter family of Reissner-Nordström-de Sitter black holes."
-date: "2026-12-23"
+date: "2026-12-24"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -27,7 +27,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** quasinormal modes; strong cosmic censorship; Reissner-Nordström-de Sitter; Cauchy horizon; spectral gap; computer-assisted proof; interval arithmetic.
 
-*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25582453](https://doi.org/10.5281/zenodo.25582453). CC BY 4.0.*
+*Version 1.0.2, 2026-12-24. DOI: [10.5281/zenodo.25582453](https://doi.org/10.5281/zenodo.25582453). CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -417,3 +417,9 @@ Claude (Anthropic), Gemini (Google) and Grok (xAI) were used in December 2026, u
 [SBZ] A. Sá Barreto, M. Zworski, *Distribution of resonances for spherical black holes*, Math. Res. Lett. 4 (1997), 103-121, <https://doi.org/10.4310/MRL.1997.v4.n1.a10>.
 
 [V] A. Vasy, S. Dyatlov, *Microlocal analysis of asymptotically hyperbolic and Kerr-de Sitter spaces*, Invent. Math. 194 (2013), 381-513, [arXiv:1012.4391](https://arxiv.org/abs/1012.4391) (with an appendix by S. Dyatlov).
+
+# Version history {#sec.history .unnumbered}
+
+**Version 1.0.2 (24 December 2026).** Updated `PROVENANCE.md` to record the full commit hash (`7579e4701fa1a096862eee072695024eae2c016e`), and added this version history. No theorem, constant, certificate or threshold changed.
+
+**Version 1.0.1 (23 December 2026).** Stamped the Zenodo concept DOI (`10.5281/zenodo.25582453`) on the manuscript, companion introduction and release metadata after the initial public release.
